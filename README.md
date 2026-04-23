@@ -88,3 +88,4 @@ This application is licensed under AGPL and builds upon the foundational work of
 
 Copyright (c) 2025 Rukn Software
 Original foundation Copyright (c) 2024 LavaLoon
+# mu_zatca
